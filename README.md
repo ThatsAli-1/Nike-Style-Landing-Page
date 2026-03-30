@@ -1,4 +1,4 @@
-# Nike-style landing page (React + Tailwind)
+# Nike-Style-Landing-Page
 
 Responsive single-page marketing layout for a footwear / lifestyle brand: hero, product grid, services, offers, reviews, newsletter, and footer. Built with **React 19**, **Vite**, and **Tailwind CSS**, following an online course and extended with a component-based structure.
 
